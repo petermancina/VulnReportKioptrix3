@@ -305,12 +305,13 @@
 - **Evidence:** The blog post publicly mentions loneferret. See the website screenshot see image below
 - **Remediation:** Avoid publishing system account names where they are not needed. Use strong, unique passwords, rate-limit or otherwise protect login attempts, and avoid reusing passwords between services.
 
-<p align="left">
+<p align="center">
 <br/>
 <img src="https://i.imgur.com/maPE9lo.png" height="70%" width="70%" alt="Webserver Blog page publicizing employee username"/>
 </p>
+<p align="center">
 <b>Image above: Webserver Blog page publicizing employee username loneferret</b>
-
+</p>
 
 <h3>Nikto Scan Results Source Evidence</h3>
 
