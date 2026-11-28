@@ -175,9 +175,10 @@
 <br/>
 <img src="https://i.imgur.com/LtOfEjP.png" height="60%" width="60%" alt="Searchsploit scripts for exploiting OpenSSH 4.7p1"/>
 </p>
+<p align="center">
+<b>Image above: Searchsploit scripts for exploiting OpenSSH 4.7p1</b>
+</p> 
 
-<b align="center">Image above: Searchsploit scripts for exploiting OpenSSH 4.7p1</b>
-  
 <h3>Low and Informational Vulnerabilities Related to Kioptrix's Use of OpenSSH version 4.7p1</h3>
 
 <h4>L1 CVE-2008-5161: OpenSSH CBC plaintext recovery</h4>
@@ -248,7 +249,7 @@
 - **Evidence:** Nikto reported responses to the four PHP Easter Egg query strings [001384] through [001387]. See Nikto scan results evidence at the end of this section, results #001384,  001385,  001386,  001387. See: https://labs.detectify.com/writeups/do-you-dare-to-show-your-php-easter-egg/
 - **Remediation:** Confirm what each request actually returns; the logo responses may disclose little beyond confirming the feature is enabled. Disable PHP Easter Egg responses or turn off expose_php if the application does not require it.
 
-<h4>Missing Permissions-Policy security header</h4>
+<h4>L9.Missing Permissions-Policy security header</h4>
 
 - **Severity:** Informational / Low 
 - **Description:** The website does not send a Permissions-Policy header. This header lets a site limit which browser features—such as the camera, microphone, or location—its pages and embedded content are allowed to use. 
