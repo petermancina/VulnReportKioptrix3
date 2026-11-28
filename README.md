@@ -362,7 +362,7 @@ Train all employees on secure password creation, password manager and MFA usage,
 
 <h2>6. Conclusion</h2>
 
-Addressing the critical and high-severity findings detailed in this report will significantly mitigate the risk of compromise for Kioptrix_3. We recommend immediate scheduling of the remediation tasks provided in Section 4.
+Addressing the critical and high-severity findings detailed in this report will significantly mitigate the risk of compromise for Kioptrix_3. I recommend immediate scheduling of the remediation tasks provided in Section 4.
 
 <!--
  ```diff
